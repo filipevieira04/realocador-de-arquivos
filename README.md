@@ -1,4 +1,4 @@
-# Organizador de Arquivos
+# Realocador de Arquivos
 
 Este repositório contém um organizador de arquivos para terminal, que pega os arquivos de uma pasta e os move para outra, separando-os em subpastas de acordo com o tipo.
 
